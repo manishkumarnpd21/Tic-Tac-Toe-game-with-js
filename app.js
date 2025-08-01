@@ -25,8 +25,9 @@ boxes.forEach((box) => {
             box.innerText = "X";
             turnO = true;
         }
-        box.Disabled=true;
+        box.disabled=true;
         checkWinner();
+
     });
 });
 
